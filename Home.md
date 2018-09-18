@@ -52,6 +52,8 @@ Objective:
 Write a python program to create the following management systems. a. Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.). Your code should have: at least five classes, _init_ constructor in all the classes, show inheritance, one super call, Use of self,  Use of at least one private data member,  Use of multiple Inheritance.
 
 Description:
+
+[Code for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1d_hospital_admin_sys.py)
 * A Person class is defined which is to be used for inheritance by other classes. It has three attributes: name, age, sex.
 * The class Patient is defined which inherits the properties of class Person. Also it has four new attributes: status, illness, insurance_name, policy_id.
 * A Doctor class is declared which has the attributes doc_name, doc_age and expertise.

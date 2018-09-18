@@ -62,10 +62,10 @@ Write a python program to create the following management systems. a. Hospital a
 
 Description:
 
-[Code for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1d_hospital_admin_sys.py)
-![Assignment 1 Problem 4 code 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1d_hospital_admin_sys_code1.PNG)
-![Assignment 1 Problem 4 code 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1d_hospital_admin_sys_code2.PNG)
-![Assignment 1 Problem 4 code 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1d_hospital_admin_sys_code3.PNG)
+![Assignment 1 Problem 4 code 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code1.PNG)
+![Assignment 1 Problem 4 code 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code2.PNG)
+![Assignment 1 Problem 4 code 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code3.PNG)
+
 * A Person class is defined which is to be used for inheritance by other classes. It has three attributes: name, age, sex.
 * The class Patient is defined which inherits the properties of class Person. Also it has four new attributes: status, illness, insurance_name, policy_id.
 * A Doctor class is declared which has the attributes doc_name, doc_age and expertise.
@@ -77,7 +77,7 @@ Description:
 * self is used in every class.
 * Private data member is used during defining name of person.
 
-![Output for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1d_hospital_admin_sys.PNG)
+![Output for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_output.PNG)
 _Problem 5:_
 
 Objective:

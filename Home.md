@@ -68,5 +68,6 @@ Description:
 * self is used in every class.
 * Private data member is used during defining name of person.
 
+![Output for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1d_hospital_admin_sys.PNG)
 _Problem 5:_
 Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file. 

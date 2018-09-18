@@ -38,6 +38,8 @@ Objective:
 Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending “python” classes but not “Web Application”
 
 Description:
+
+[Code for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1c_list_of_students.py)
 * A function "list1" is declared which can take a list.
 * Another function "Diff" is declared which takes tow lists as inputs and converts the lists into set and gives the difference of the lists.
 * The function "list1" is called twice to take the input of the lists of the students who are taking "Python" and who are taking "Web application".

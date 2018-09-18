@@ -34,6 +34,7 @@ Description:
 * The unmatched words are kept in a list.
 * Then the words are printed in the output file one by one.
 
+![Output for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1b_deletes_words_of_file.PNG)
 _Problem 3:_
 
 Objective:

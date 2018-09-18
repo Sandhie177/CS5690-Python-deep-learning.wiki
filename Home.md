@@ -6,7 +6,7 @@ Objective:
 Search in a string and find the first non-repeated characters in that string.
 
 Description:
-
+[Code for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1a_non_repeating_letter.py)
 * The code take the string as input.
 * Two loops are used in code.
 * For the first loop, it take the letters of the sentence one by one.

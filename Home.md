@@ -78,6 +78,7 @@ Description:
 * Private data member is used during defining name of person.
 
 ![Output for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_output.PNG)
+
 _Problem 5:_
 
 Objective:
@@ -91,4 +92,4 @@ Program a code which download a webpage contains a table using Request library, 
 
 
 
-![Output for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1e_web_table.PNG)
+![Output for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_web_table_output.PNG)

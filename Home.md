@@ -45,14 +45,14 @@ Consider the following scenario. You have a list of students who are attending c
 
 Description:
 
-[Code for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1c_list_of_students.py)
+
 ![Assignment 1 Problem 3 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_code.PNG)
 * A function "list1" is declared which can take a list.
 * Another function "Diff" is declared which takes tow lists as inputs and converts the lists into set and gives the difference of the lists.
 * The function "list1" is called twice to take the input of the lists of the students who are taking "Python" and who are taking "Web application".
 * The "Diff" function is called to get the list of the students who is attending the class "Python" but not "Web application"
 
-![Output for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1c_list_of_students.PNG)
+![Output for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_output.PNG)
 
 _Problem 4:_
 

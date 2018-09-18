@@ -16,6 +16,7 @@ Description:
 * If it finds any match, it increases the count.
 * Then it matches if the number of count is one.
 * If it is one, it prints the letter.
+
 ![Output for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Output_snapshots/Assignment_1a_non_repeating_letter_output.PNG)
 
 

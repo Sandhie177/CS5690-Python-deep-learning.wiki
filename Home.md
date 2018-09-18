@@ -19,12 +19,41 @@ _Problem 2:_
 
 Objective:
 Program a code such to remove everything in the File1 which is inside File2.
+
 Description:
+* Here, two files File1 and File2 are opened for reading.
+* And another file output is opened for writing.
+* The words of File1 and File2 are seperated interms of spaces.
+* Then the files are matched word by words.
+* The match is case insensitive.
+* The unmatched words are kept in a list.
+* Then the words are printed in the output file one by one.
 
 _Problem 3:_
 
 Objective:
 Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending “python” classes but not “Web Application”
+
 Description:
+* A function "list1" is declared which can take a list.
+* Another function "Diff" is declared which takes tow lists as inputs and converts the lists into set and gives the difference of the lists.
+* The function "list1" is called twice to take the input of the lists of the students who are taking "Python" and who are taking "Web application".
+* The "Diff" function is called to get the list of the students who is attending the class "Python" but not "Web application"
 
 _Problem 4:_
+
+Objective:
+
+Write a python program to create the following management systems. a. Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.). Your code should have: at least five classes, _init_ constructor in all the classes, show inheritance, one super call, Use of self,  Use of at least one private data member,  Use of multiple Inheritance.
+
+Description:
+* A Person class is defined which is to be used for inheritance by other classes. It has three attributes: name, age, sex.
+* The class Patient is defined which inherits the properties of class Person. Also it has four new attributes: status, illness, insurance_name, policy_id.
+* A Doctor class is declared which has the attributes doc_name, doc_age and expertise.
+* A Nurse class is declared which inherits the properties of class Person. Also it has one new attribute: department.
+* A Clerk class is declared which inherits the properties of class Person. And it has one new attribute: department.
+* A Book class is declared which inherits the properties of class Patient and class Doctor. This is an example of multiple inheritance.
+* _init_constructor is used in all the classes.
+* Super call is used in the class Nurse.
+* self is used in every class.
+* Private data member is used during defining name of person.

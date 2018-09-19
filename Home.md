@@ -45,12 +45,14 @@ Program a code such to remove everything in the File1 which is inside File2.
 * Then the words are printed in the output file one by one.
 
 **Code:**
+
 [Code for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1b_deletes_words_of_file.py)
 ![Assignment 1 Problem 2 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_code.PNG)
 
 
 **Output:**
 
+[Supporting docs for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/tree/master/Assignment_1/Assignment_1b_supporting_doc)
 ![Output for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_output.PNG)
 
 ### Problem 3:
@@ -133,6 +135,7 @@ Program a code which download a webpage contains a table using Request library, 
 
 **Output:**
 
+[Output file for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/tree/master/Assignment_1/Assignment_1e_output_file)
 ![Output for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_output.PNG)
 
 

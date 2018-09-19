@@ -28,6 +28,9 @@ Search in a string and find the first non-repeated characters in that string.
 **Output:**
 ![Output for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_output.PNG)
 
+**Evaluation:**
+
+The code shows the exact input output relation that was mentioned in the assignment objective. Different types of strings were used for the validation if the code and it was able to find the first non-repeating letter from all of the string types.
 
 ### Problem 2:
 
@@ -55,6 +58,10 @@ Program a code such to remove everything in the File1 which is inside File2.
 [Supporting docs for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/tree/master/Assignment_1/Assignment_1b_supporting_doc)
 ![Output for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_output.PNG)
 
+**Evaluation:**
+
+The code generates the exact file which was supposed to be generated according to the objective. The matching operation is case insensitive as per instruction.
+
 ### Problem 3:
 
 **Objective:**
@@ -74,6 +81,10 @@ Consider the following scenario. You have a list of students who are attending c
 
 **Output:**
 ![Output for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_output.PNG)
+
+Evaluation:
+
+The input output relationship matches the exact requirement mentioned in the assignment problem. The code is written to be used with any number of input students. Instead of using the student list inside the code, we have taken the list as an variable input which makes the code more easier to use.
 
 ### Problem 4:
 
@@ -104,6 +115,10 @@ Write a python program to create the following management systems. a. Hospital a
 **Output:**
 
 ![Output for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_output.PNG)
+
+**Evaluation:**
+
+The code contains all the required specifications. For the verification of the output, we have showed only one element per class. But it can be modified with any number of elements per class.
 
 ### Problem 5:
 
@@ -137,6 +152,17 @@ Program a code which download a webpage contains a table using Request library, 
 
 [Output file for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/tree/master/Assignment_1/Assignment_1e_output_file)
 ![Output for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_output.PNG)
+
+Evaluation:
+
+The output file shows that the table elements are parsed properly. The code can be used for any kinds of links with the similar table elements and it can be modified to be used for a wide range of links containing tables. 
+
+### Conclusion:
+All the required problems were solved successfully during this assignment. Through this assignment, we got to work with the basic commands and properties of “Python”. For this assignment, we used the software “Anaconda”. And all the required files and videos are documented in the Github link:
+
+[Link for all codes, videos and screenshots](https://github.com/Sandhie177/CS5690-Python-deep-learning/tree/master/Assignment_1)
+
+
 
 
 

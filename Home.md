@@ -21,6 +21,7 @@ Search in a string and find the first non-repeated characters in that string.
 * If it is one, it prints the letter.
 
 **Code:**
+[Code for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1a_non_repeating_letter.py)
 ![Assignment 1 Problem 1 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_code.PNG)
 
 **Output:**

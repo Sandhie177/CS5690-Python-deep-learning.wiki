@@ -21,6 +21,7 @@ Search in a string and find the first non-repeated characters in that string.
 * If it is one, it prints the letter.
 
 **Code:**
+
 [Code for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1a_non_repeating_letter.py)
 ![Assignment 1 Problem 1 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_code.PNG)
 
@@ -44,7 +45,7 @@ Program a code such to remove everything in the File1 which is inside File2.
 * Then the words are printed in the output file one by one.
 
 **Code:**
-
+[Code for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1b_deletes_words_of_file.py)
 ![Assignment 1 Problem 2 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_code.PNG)
 
 
@@ -66,6 +67,7 @@ Consider the following scenario. You have a list of students who are attending c
 
 **Code:**
 
+[Code for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1c_list_of_students.py)
 ![Assignment 1 Problem 3 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_code.PNG)
 
 **Output:**
@@ -92,6 +94,7 @@ Write a python program to create the following management systems. a. Hospital a
 
 **Code:**
 
+[Code for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1d_hospital_admin_sys.py)
 ![Assignment 1 Problem 4 code 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code1.PNG)
 ![Assignment 1 Problem 4 code 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code2.PNG)
 ![Assignment 1 Problem 4 code 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code3.PNG)
@@ -125,6 +128,7 @@ Program a code which download a webpage contains a table using Request library, 
 
 **Code:**
 
+[Code for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Assignment_1e_data_parsing_from_table.py)
 ![Assignment 1 Problem 5 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_code.PNG)
 
 **Output:**

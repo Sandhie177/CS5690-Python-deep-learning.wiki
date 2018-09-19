@@ -12,8 +12,6 @@ Search in a string and find the first non-repeated characters in that string.
 
 **Description:**
 
-**Code:**
-![Assignment 1 Problem 1 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_code.PNG)
 * The code take the string as input.
 * Two loops are used in code.
 * For the first loop, it take the letters of the sentence one by one.
@@ -21,6 +19,9 @@ Search in a string and find the first non-repeated characters in that string.
 * If it finds any match, it increases the count.
 * Then it matches if the number of count is one.
 * If it is one, it prints the letter.
+
+**Code:**
+![Assignment 1 Problem 1 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_code.PNG)
 
 **Output:**
 ![Output for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_output.PNG)
@@ -33,10 +34,6 @@ Program a code such to remove everything in the File1 which is inside File2.
 
 **Description:**
 
-**Code:**
-
-![Assignment 1 Problem 2 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_code.PNG)
-
 * Here, two files File1 and File2 are opened for reading.
 * And another file output is opened for writing.
 * The words of File1 and File2 are seperated interms of spaces.
@@ -44,6 +41,11 @@ Program a code such to remove everything in the File1 which is inside File2.
 * The match is case insensitive.
 * The unmatched words are kept in a list.
 * Then the words are printed in the output file one by one.
+
+**Code:**
+
+![Assignment 1 Problem 2 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_code.PNG)
+
 
 **Output:**
 
@@ -56,13 +58,14 @@ Consider the following scenario. You have a list of students who are attending c
 
 **Description:**
 
-**Code:**
-
-![Assignment 1 Problem 3 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_code.PNG)
 * A function "list1" is declared which can take a list.
 * Another function "Diff" is declared which takes tow lists as inputs and converts the lists into set and gives the difference of the lists.
 * The function "list1" is called twice to take the input of the lists of the students who are taking "Python" and who are taking "Web application".
 * The "Diff" function is called to get the list of the students who is attending the class "Python" but not "Web application"
+
+**Code:**
+
+![Assignment 1 Problem 3 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_code.PNG)
 
 **Output:**
 ![Output for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_output.PNG)
@@ -75,12 +78,6 @@ Write a python program to create the following management systems. a. Hospital a
 
 **Description:**
 
-**Code:**
-
-![Assignment 1 Problem 4 code 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code1.PNG)
-![Assignment 1 Problem 4 code 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code2.PNG)
-![Assignment 1 Problem 4 code 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code3.PNG)
-
 * A Person class is defined which is to be used for inheritance by other classes. It has three attributes: name, age, sex.
 * The class Patient is defined which inherits the properties of class Person. Also it has four new attributes: status, illness, insurance_name, policy_id.
 * A Doctor class is declared which has the attributes doc_name, doc_age and expertise.
@@ -91,6 +88,12 @@ Write a python program to create the following management systems. a. Hospital a
 * Super call is used in the class Nurse.
 * self is used in every class.
 * Private data member is used during defining name of person.
+
+**Code:**
+
+![Assignment 1 Problem 4 code 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code1.PNG)
+![Assignment 1 Problem 4 code 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code2.PNG)
+![Assignment 1 Problem 4 code 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code3.PNG)
 
 **Output:**
 
@@ -103,10 +106,6 @@ Write a python program to create the following management systems. a. Hospital a
 Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file. 
 
 **Description:**
-
-**Code:**
-
-![Assignment 1 Problem 5 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_code.PNG)
 
 * At first, the required libraries are imported. "BeautifulSoup" for data parsing, "urllib" for importing the html file from a url link,"re" for regexp operation.
 * The contents of the url is taken into a variable.
@@ -121,7 +120,11 @@ Program a code which download a webpage contains a table using Request library, 
 * With if condition, header elements are placed in the file with appropriate column widths.
 * With if condition, column elements of a row are placed in the file with appropriate column widths.
 * With if condition, column elements of a row which has a blank player and team name are placed in the file with appropriate column widths.
-* The output file is closed. 
+* The output file is closed.
+
+**Code:**
+
+![Assignment 1 Problem 5 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_code.PNG)
 
 **Output:**
 

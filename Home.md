@@ -1,4 +1,7 @@
 **Assignment 1:**
+# Introduction:
+
+In the first four weeks of Python/deep learning class, we got to work with the basic functions of python software. The definition and working principle of Condition, Function, Loop, Set, List, Tuple, Class, Web parsing were the topics that we used for these classes. This assignment includes all of the things mentioned above. The first problem deals with the use of “Conditional Statement”. The second problem deals with the use of “File handling” and “Conditional Statement”. For solving the third problem, “Set” “List” and “Function” were used. The fourth problem works on the basis of “Class” and “Inheritance”. And the last problem is solely based on “Web parsing” and the use of library “BeautifulSoup”. The five parts of these assignment are described below.
 
 _Problem 1:_
 

@@ -161,6 +161,7 @@ The output file shows that the table elements are parsed properly. The code can 
 All the required problems were solved successfully during this assignment. Through this assignment, we got to work with the basic commands and properties of “Python”. For this assignment, we used the software “Anaconda”. And all the required files and videos are documented in the Github link:
 
 [Link for all codes, videos and screenshots](https://github.com/Sandhie177/CS5690-Python-deep-learning/tree/master/Assignment_1)
+
 [Youtube links](https://www.youtube.com/watch?v=6dKoydibprg&list=PLB2wNg44fzNK-aGFpg1DQqCdgyn8b2T9p)
 
 

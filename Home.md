@@ -7,11 +7,12 @@ In the first four weeks of Python/deep learning class, we got to work with the b
 
 ### Problem 1:
 
-Objective:
+**Objective:**
 Search in a string and find the first non-repeated characters in that string.
 
-Description:
+**Description:**
 
+**Code:**
 ![Assignment 1 Problem 1 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_code.PNG)
 * The code take the string as input.
 * Two loops are used in code.
@@ -21,15 +22,18 @@ Description:
 * Then it matches if the number of count is one.
 * If it is one, it prints the letter.
 
+**Output:**
 ![Output for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_output.PNG)
 
 
 ### Problem 2:
 
-Objective:
+**Objective:**
 Program a code such to remove everything in the File1 which is inside File2.
 
-Description:
+**Description:**
+
+**Code:**
 
 ![Assignment 1 Problem 2 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_code.PNG)
 
@@ -41,16 +45,18 @@ Description:
 * The unmatched words are kept in a list.
 * Then the words are printed in the output file one by one.
 
+**Output:**
 
 ![Output for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_output.PNG)
 
 ### Problem 3:
 
-Objective:
+**Objective:**
 Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending “python” classes but not “Web Application”
 
-Description:
+**Description:**
 
+**Code:**
 
 ![Assignment 1 Problem 3 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_code.PNG)
 * A function "list1" is declared which can take a list.
@@ -58,15 +64,18 @@ Description:
 * The function "list1" is called twice to take the input of the lists of the students who are taking "Python" and who are taking "Web application".
 * The "Diff" function is called to get the list of the students who is attending the class "Python" but not "Web application"
 
+**Output:**
 ![Output for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_output.PNG)
 
 ### Problem 4:
 
-Objective:
+**Objective:**
 
 Write a python program to create the following management systems. a. Hospital admission System (e.g. classes Patient, Doctor, Medical Admission Clerk, Book, Nurse,etc.). Your code should have: at least five classes, _init_ constructor in all the classes, show inheritance, one super call, Use of self,  Use of at least one private data member,  Use of multiple Inheritance.
 
-Description:
+**Description:**
+
+**Code:**
 
 ![Assignment 1 Problem 4 code 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code1.PNG)
 ![Assignment 1 Problem 4 code 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_code2.PNG)
@@ -83,15 +92,19 @@ Description:
 * self is used in every class.
 * Private data member is used during defining name of person.
 
+**Output:**
+
 ![Output for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_output.PNG)
 
 ### Problem 5:
 
-Objective:
+**Objective:**
 
 Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file. 
 
-Description:
+**Description:**
+
+**Code:**
 
 ![Assignment 1 Problem 5 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_code.PNG)
 
@@ -110,6 +123,7 @@ Description:
 * With if condition, column elements of a row which has a blank player and team name are placed in the file with appropriate column widths.
 * The output file is closed. 
 
+**Output:**
 
 ![Output for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_output.PNG)
 

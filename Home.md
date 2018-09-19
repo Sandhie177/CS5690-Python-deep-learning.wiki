@@ -1,9 +1,11 @@
-**Assignment 1:**
-# Introduction:
+
+# Assignment 1:
+
+## Introduction:
 
 In the first four weeks of Python/deep learning class, we got to work with the basic functions of python software. The definition and working principle of Condition, Function, Loop, Set, List, Tuple, Class, Web parsing were the topics that we used for these classes. This assignment includes all of the things mentioned above. The first problem deals with the use of “Conditional Statement”. The second problem deals with the use of “File handling” and “Conditional Statement”. For solving the third problem, “Set” “List” and “Function” were used. The fourth problem works on the basis of “Class” and “Inheritance”. And the last problem is solely based on “Web parsing” and the use of library “BeautifulSoup”. The five parts of these assignment are described below.
 
-_Problem 1:_
+### Problem 1:
 
 Objective:
 Search in a string and find the first non-repeated characters in that string.
@@ -22,7 +24,7 @@ Description:
 ![Output for Assignment 1 Problem 1](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1a_non_repeating_letter_output.PNG)
 
 
-_Problem 2:_
+### Problem 2:
 
 Objective:
 Program a code such to remove everything in the File1 which is inside File2.
@@ -41,7 +43,8 @@ Description:
 
 
 ![Output for Assignment 1 Problem 2](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1b_deletes_words_of_file_output.PNG)
-_Problem 3:_
+
+### Problem 3:
 
 Objective:
 Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending “python” classes but not “Web Application”
@@ -57,7 +60,7 @@ Description:
 
 ![Output for Assignment 1 Problem 3](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1c_list_of_students_output.PNG)
 
-_Problem 4:_
+### Problem 4:
 
 Objective:
 
@@ -82,7 +85,7 @@ Description:
 
 ![Output for Assignment 1 Problem 4](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1d_hospital_admin_sys_output.PNG)
 
-_Problem 5:_
+### Problem 5:
 
 Objective:
 

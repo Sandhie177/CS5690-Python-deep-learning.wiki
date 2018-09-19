@@ -85,11 +85,30 @@ Objective:
 
 Program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library. You should save all the information of the table in a file. 
 
+Description:
+
+![Assignment 1 Problem 5 code](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_code.PNG)
+
+* At first, the required libraries are imported. "BeautifulSoup" for data parsing, "urllib" for importing the html file from a url link,"re" for regexp operation.
+* The contents of the url is taken into a variable.
+* BeautifulSoup is used for parsing the elements.
+* A file is opened for writing the column elements.
+* Table data is obtained for each tr tag which represents rows.
+* Table header is extracted using regexp operation and kept in "match".
+* Column elements with numbers are extracted using regexp operation and kept in "match1".
+* Column elements with player name which has links are extracted using regexp operation and kept in "match2".
+* Column elements with team name which has links are extracted using regexp operation and kept in "match3".
+* Column elements with blank player name and team name  are extracted using regexp operation and kept in "match4".
+* With if condition, header elements are placed in the file with appropriate column widths.
+* With if condition, column elements of a row are placed in the file with appropriate column widths.
+* With if condition, column elements of a row which has a blank player and team name are placed in the file with appropriate column widths.
+* The output file is closed. 
+
+
+![Output for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_data_parsing_from_table_output.PNG)
 
 
 
 
 
 
-
-![Output for Assignment 1 Problem 5](https://github.com/Sandhie177/CS5690-Python-deep-learning/blob/master/Assignment_1/Code%20and%20Output_snapshots/Assignment_1e_web_table_output.PNG)
